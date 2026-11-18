@@ -2,6 +2,8 @@
 
 # Gaussian beam divergence simulation: near-IR and mid-IR
 
+For the newer 4 µm studies, see the [mid-infrared research and benchmark index](outputs/midir-beam-divergence/README.md).
+
 This project compares free-space Gaussian beams over a propagation range of 0–100 km. It contains equivalent Python and MATLAB implementations.
 
 ## Baseline assumptions
