@@ -23,3 +23,16 @@ python outputs/midir-beam-divergence/design-direct-coherence-diversity.py
 The scripts print the numerical results and write their figures and data beside the source. For the earlier Fresnel examples, run `fresnel-simulator.ps1` and `fresnel-beam-comparison.ps1` in PowerShell. The [tools directory](tools/) contains the supporting Python scripts for the schematics, historical phase mask figures, and launch sweep. Run those from the repository root; `compute-phase-mask-effect.py` generates the input used by `render-phase-mask-effect.py`.
 
 The earlier link studies use different conventions for normalizing receiver power. Check whether each table is per watt incident before clipping or per watt launched after clipping. The [direct link report](direct-coherence-diversity-research.md) states which aperture, angle, turbulence and throughput assumptions apply to its results.
+
+
+## Propagation maps and compact phase plates
+
+Run these commands from the repository root.
+
+    python outputs/midir-beam-divergence/tools/plot-compact-phase-plates.py
+    python outputs/midir-beam-divergence/tools/plot-beam-propagation-maps.py
+    python outputs/midir-beam-divergence/tools/plot-research-propagation-maps.py
+    python outputs/midir-beam-divergence/tools/illustrate-compact-plate-link.py --receiver-diameter 0.90
+    python outputs/midir-beam-divergence/tools/measure-compact-receiver.py
+
+The two propagation commands generate the benchmark maps followed by the later research cases and combine them into beam-propagation-maps/mid-ir-2d-propagation-maps.pdf. Intermediate figures and PDFs are written under tools/propagation-atlas/. The compact-plate measurement command prints FWHM, D50, D80, D90 and receiver power for centered 30 cm and 90 cm openings at 100 km. Its dB values use power entering the design as the reference. The illustration command accepts the receiver diameter in meters.

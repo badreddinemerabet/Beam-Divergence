@@ -21,7 +21,7 @@ def phases(paths, radius_factor):
                   np.array([[radius_factor], [1.]])) for path in paths]
 
 
-def stats(tx, u, w, field):
+def stats(tx, u, w, field, *, receiver_radius_m=receiver_radius):
     scale = np.pi * tx / (shaper.WAVELENGTH * dist)
     pupil = w * u * field
     launched = 2 * (w * u) @ abs(field)**2
@@ -49,7 +49,7 @@ def stats(tx, u, w, field):
     first_below = np.flatnonzero(intensity <= .5 * intensity[0])[0]
     j = slice(first_below - 1, first_below + 1)
     fwhm = 2 * np.interp(.5 * intensity[0], intensity[j][::-1], sample[j][::-1]) / scale
-    return [fwhm, *diameters, 1000 * disk(scale * receiver_radius), 100 * launched]
+    return [fwhm, *diameters, 1000 * disk(scale * receiver_radius_m), 100 * launched]
 
 
 def gaussian(tx, beta, focused, u):
