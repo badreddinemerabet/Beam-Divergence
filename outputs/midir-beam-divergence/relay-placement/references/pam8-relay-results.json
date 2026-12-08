@@ -1,0 +1,207 @@
+{
+  "modulation": "Gray-coded NRZ-PAM8",
+  "baud": 1000000000.0,
+  "raw_bps": 3000000000.0,
+  "levels_mW": [
+    0.01,
+    0.15142857142857144,
+    0.29285714285714287,
+    0.4342857142857143,
+    0.5757142857142857,
+    0.7171428571428572,
+    0.8585714285714285,
+    1.0
+  ],
+  "mean_launch_mW": 0.505,
+  "labels": [
+    "000",
+    "001",
+    "011",
+    "010",
+    "110",
+    "111",
+    "101",
+    "100"
+  ],
+  "symbols_per_case": 1048576,
+  "bits_per_case": 3145728,
+  "seed": 4261,
+  "settings": {
+    "wavelength_um": 4,
+    "ground_tx_diameter_m": 0.65,
+    "relay_receive_diameter_m": 1,
+    "relay_transmit_diameter_m": 1,
+    "final_receive_diameter_m": 0.3,
+    "relay_altitude_km": 20,
+    "launch_amplitude_taper": 1.3146,
+    "focus": "Each transmitter wavefront converges toward its own receiver",
+    "power_reference": "After transmitting stop to receiving entrance aperture",
+    "sensitivity": "Illustrative thresholds referred to receiving entrance aperture"
+  },
+  "first_hop": {
+    "bit_errors": 0,
+    "ber": 0.0,
+    "symbol_errors": 0,
+    "ser": 0.0
+  },
+  "measurements": [
+    {
+      "range_km": 100,
+      "direct": {
+        "bit_errors": 8956,
+        "ber": 0.0028470357259114585,
+        "symbol_errors": 8956,
+        "ser": 0.008541107177734375,
+        "local_errors": {
+          "bit_errors": 8956,
+          "ber": 0.0028470357259114585,
+          "symbol_errors": 8956,
+          "ser": 0.008541107177734375
+        },
+        "top_level_signal_uA": 60.70889441223844
+      },
+      "second_hop": {
+        "bit_errors": 44,
+        "ber": 1.3987223307291666e-05,
+        "symbol_errors": 44,
+        "ser": 4.1961669921875e-05,
+        "local_errors": {
+          "bit_errors": 44,
+          "ber": 1.3987223307291666e-05,
+          "symbol_errors": 44,
+          "ser": 4.1961669921875e-05
+        },
+        "top_level_signal_uA": 192.87085841934436
+      }
+    },
+    {
+      "range_km": 200,
+      "direct": {
+        "bit_errors": 174408,
+        "ber": 0.05544281005859375,
+        "symbol_errors": 174388,
+        "ser": 0.16630935668945312,
+        "local_errors": {
+          "bit_errors": 174408,
+          "ber": 0.05544281005859375,
+          "symbol_errors": 174388,
+          "ser": 0.16630935668945312
+        },
+        "top_level_signal_uA": 15.844089614161517
+      },
+      "second_hop": {
+        "bit_errors": 18795,
+        "ber": 0.005974769592285156,
+        "symbol_errors": 18795,
+        "ser": 0.01792430877685547,
+        "local_errors": {
+          "bit_errors": 18795,
+          "ber": 0.005974769592285156,
+          "symbol_errors": 18795,
+          "ser": 0.01792430877685547
+        },
+        "top_level_signal_uA": 45.03755661438188
+      }
+    },
+    {
+      "range_km": 300,
+      "direct": {
+        "bit_errors": 496857,
+        "ber": 0.15794658660888672,
+        "symbol_errors": 464521,
+        "ser": 0.44300174713134766,
+        "local_errors": {
+          "bit_errors": 496857,
+          "ber": 0.15794658660888672,
+          "symbol_errors": 464521,
+          "ser": 0.44300174713134766
+        },
+        "top_level_signal_uA": 7.098362372635246
+      },
+      "second_hop": {
+        "bit_errors": 124240,
+        "ber": 0.039494832356770836,
+        "symbol_errors": 124238,
+        "ser": 0.11848258972167969,
+        "local_errors": {
+          "bit_errors": 124240,
+          "ber": 0.039494832356770836,
+          "symbol_errors": 124238,
+          "ser": 0.11848258972167969
+        },
+        "top_level_signal_uA": 19.076024150021812
+      }
+    },
+    {
+      "range_km": 400,
+      "direct": {
+        "bit_errors": 827102,
+        "ber": 0.26292864481608075,
+        "symbol_errors": 644420,
+        "ser": 0.6145668029785156,
+        "local_errors": {
+          "bit_errors": 827102,
+          "ber": 0.26292864481608075,
+          "symbol_errors": 644420,
+          "ser": 0.6145668029785156
+        },
+        "top_level_signal_uA": 4.004031408158598
+      },
+      "second_hop": {
+        "bit_errors": 322491,
+        "ber": 0.10251712799072266,
+        "symbol_errors": 319602,
+        "ser": 0.3047962188720703,
+        "local_errors": {
+          "bit_errors": 322491,
+          "ber": 0.10251712799072266,
+          "symbol_errors": 319602,
+          "ser": 0.3047962188720703
+        },
+        "top_level_signal_uA": 10.439646633875201
+      }
+    },
+    {
+      "range_km": 500,
+      "direct": {
+        "bit_errors": 1068303,
+        "ber": 0.33960437774658203,
+        "symbol_errors": 738353,
+        "ser": 0.7041482925415039,
+        "local_errors": {
+          "bit_errors": 1068303,
+          "ber": 0.33960437774658203,
+          "symbol_errors": 738353,
+          "ser": 0.7041482925415039
+        },
+        "top_level_signal_uA": 2.565906560958417
+      },
+      "second_hop": {
+        "bit_errors": 539458,
+        "ber": 0.17148907979329428,
+        "symbol_errors": 494079,
+        "ser": 0.4711904525756836,
+        "local_errors": {
+          "bit_errors": 539458,
+          "ber": 0.17148907979329428,
+          "symbol_errors": 494079,
+          "ser": 0.4711904525756836
+        },
+        "top_level_signal_uA": 6.5660059649214695
+      }
+    }
+  ],
+  "receiver": {
+    "tx_bandwidth_Hz": 1000000000.0,
+    "rx_bandwidth_Hz": 750000000.0,
+    "responsivity_A_W": 1.0,
+    "coupling": 0.5,
+    "background_W": 1e-08,
+    "dark_current_A": 1e-08,
+    "thermal_noise_A_per_sqrt_Hz": 2e-11,
+    "current_limit_A": 0.001,
+    "sample_time_UI": 0.8125,
+    "thresholds": "static midpoints"
+  },
+  "assumptions": "Linear power modulation, equiprobable symbols, ideal timing and pointing, diffraction only, independent shot and electronic noise, no FEC or equalization. Active relay decodes and retransmits its decisions using a second laser."
+}

@@ -1,0 +1,549 @@
+{
+  "optical_channels": [
+    {
+      "range_km": 100,
+      "relay_km": 20,
+      "first_hop": 0.9858752234621774,
+      "direct": 0.1266182396138571,
+      "passive": 0.028268483085131194,
+      "active": 0.39903641420415975,
+      "gaussian_fraction": {
+        "direct": 0.12141778882447687,
+        "active": 0.3857417168386887,
+        "passive": 0.03421515079931482
+      }
+    },
+    {
+      "range_km": 200,
+      "relay_km": 20,
+      "first_hop": 0.9858752234621774,
+      "direct": 0.03312060728076215,
+      "passive": 0.005503899190748215,
+      "active": 0.09400974232005542,
+      "gaussian_fraction": {
+        "direct": 0.03168817922832303,
+        "active": 0.09007511322876376,
+        "passive": 0.006728426761554486
+      }
+    },
+    {
+      "range_km": 300,
+      "relay_km": 20,
+      "first_hop": 0.9858752234621774,
+      "direct": 0.014844735562840604,
+      "passive": 0.002269021584953352,
+      "active": 0.039870383513253706,
+      "gaussian_fraction": {
+        "direct": 0.014196724745270492,
+        "active": 0.03815204830004362,
+        "passive": 0.002778132028742251
+      }
+    },
+    {
+      "range_km": 400,
+      "relay_km": 20,
+      "first_hop": 0.9858752234621774,
+      "direct": 0.00837482928952023,
+      "passive": 0.001230940937465427,
+      "active": 0.02182882701694692,
+      "gaussian_fraction": {
+        "direct": 0.008008062816317196,
+        "active": 0.0208792932677504,
+        "passive": 0.0015078917446715646
+      }
+    },
+    {
+      "range_km": 500,
+      "relay_km": 20,
+      "first_hop": 0.9858752234621774,
+      "direct": 0.005367215597055263,
+      "passive": 0.0007711968401490299,
+      "active": 0.01373177376976518,
+      "gaussian_fraction": {
+        "direct": 0.005131813121916833,
+        "active": 0.01313201192984294,
+        "passive": 0.0009449211467622798
+      }
+    }
+  ],
+  "ground_to_relay_fraction": 0.9858752234621774,
+  "gaussian_ground_to_relay_fraction": 0.990172673904403,
+  "plate_pair_transmission": 0.9984303430731624,
+  "max_grid_difference_dB": 1.2148622479160626e-08,
+  "assumptions": "Original compact-45cm mask profiles, 13.382 mm Gaussian input, 112.5 mm gap. Ideal pupil imaging to 65 cm ground and 1 m active Tx; external focus set for each hop. Passive relay 1 m and 98% throughput. Active fractions are for the second hop alone. Fractions relative to power after launch stop. Ideal pointing, no material absorption, atmosphere, jitter, coding or equalization. Receiver settings from simulate-relay-ook.py.",
+  "symbols_per_case": 1048576,
+  "rate_Gbaud": 1,
+  "mean_launch_mW": 0.505,
+  "relay_decisions": {
+    "2": {
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    "4": {
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    "8": {
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    }
+  },
+  "measurements": [
+    {
+      "format": "OOK",
+      "range_km": 100,
+      "architecture": "direct",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 100,
+      "architecture": "passive",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 100,
+      "architecture": "active",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 200,
+      "architecture": "direct",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 200,
+      "architecture": "passive",
+      "gaussian_ber": 0.011882781982421875,
+      "bit_errors": 33520,
+      "ber": 0.0319671630859375,
+      "symbol_errors": 33520,
+      "ser": 0.0319671630859375
+    },
+    {
+      "format": "OOK",
+      "range_km": 200,
+      "architecture": "active",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 300,
+      "architecture": "direct",
+      "gaussian_ber": 1.9073486328125e-06,
+      "bit_errors": 1,
+      "ber": 9.5367431640625e-07,
+      "symbol_errors": 1,
+      "ser": 9.5367431640625e-07
+    },
+    {
+      "format": "OOK",
+      "range_km": 300,
+      "architecture": "passive",
+      "gaussian_ber": 0.1742868423461914,
+      "bit_errors": 232343,
+      "ber": 0.22157955169677734,
+      "symbol_errors": 232343,
+      "ser": 0.22157955169677734
+    },
+    {
+      "format": "OOK",
+      "range_km": 300,
+      "architecture": "active",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 400,
+      "architecture": "direct",
+      "gaussian_ber": 0.00372314453125,
+      "bit_errors": 2779,
+      "ber": 0.0026502609252929688,
+      "symbol_errors": 2779,
+      "ser": 0.0026502609252929688
+    },
+    {
+      "format": "OOK",
+      "range_km": 400,
+      "architecture": "passive",
+      "gaussian_ber": 0.3050050735473633,
+      "bit_errors": 354989,
+      "ber": 0.3385438919067383,
+      "symbol_errors": 354989,
+      "ser": 0.3385438919067383
+    },
+    {
+      "format": "OOK",
+      "range_km": 400,
+      "architecture": "active",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 500,
+      "architecture": "direct",
+      "gaussian_ber": 0.04219627380371094,
+      "bit_errors": 37342,
+      "ber": 0.03561210632324219,
+      "symbol_errors": 37342,
+      "ser": 0.03561210632324219
+    },
+    {
+      "format": "OOK",
+      "range_km": 500,
+      "architecture": "passive",
+      "gaussian_ber": 0.3743629455566406,
+      "bit_errors": 416219,
+      "ber": 0.39693737030029297,
+      "symbol_errors": 416219,
+      "ser": 0.39693737030029297
+    },
+    {
+      "format": "OOK",
+      "range_km": 500,
+      "architecture": "active",
+      "gaussian_ber": 7.62939453125e-06,
+      "bit_errors": 5,
+      "ber": 4.76837158203125e-06,
+      "symbol_errors": 5,
+      "ser": 4.76837158203125e-06
+    },
+    {
+      "format": "PAM4",
+      "range_km": 100,
+      "architecture": "direct",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "PAM4",
+      "range_km": 100,
+      "architecture": "passive",
+      "gaussian_ber": 0.00045108795166015625,
+      "bit_errors": 4115,
+      "ber": 0.0019621849060058594,
+      "symbol_errors": 4115,
+      "ser": 0.003924369812011719
+    },
+    {
+      "format": "PAM4",
+      "range_km": 100,
+      "architecture": "active",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "PAM4",
+      "range_km": 200,
+      "architecture": "direct",
+      "gaussian_ber": 0.0007886886596679688,
+      "bit_errors": 1145,
+      "ber": 0.0005459785461425781,
+      "symbol_errors": 1145,
+      "ser": 0.0010919570922851562
+    },
+    {
+      "format": "PAM4",
+      "range_km": 200,
+      "architecture": "passive",
+      "gaussian_ber": 0.1746983528137207,
+      "bit_errors": 452624,
+      "ber": 0.21582794189453125,
+      "symbol_errors": 422157,
+      "ser": 0.4026002883911133
+    },
+    {
+      "format": "PAM4",
+      "range_km": 200,
+      "architecture": "active",
+      "gaussian_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "PAM4",
+      "range_km": 300,
+      "architecture": "direct",
+      "gaussian_ber": 0.04611396789550781,
+      "bit_errors": 84865,
+      "ber": 0.0404667854309082,
+      "symbol_errors": 84865,
+      "ser": 0.0809335708618164
+    },
+    {
+      "format": "PAM4",
+      "range_km": 300,
+      "architecture": "passive",
+      "gaussian_ber": 0.3539104461669922,
+      "bit_errors": 805173,
+      "ber": 0.38393640518188477,
+      "symbol_errors": 628229,
+      "ser": 0.599125862121582
+    },
+    {
+      "format": "PAM4",
+      "range_km": 300,
+      "architecture": "active",
+      "gaussian_ber": 0.000148773193359375,
+      "bit_errors": 204,
+      "ber": 9.72747802734375e-05,
+      "symbol_errors": 204,
+      "ser": 0.000194549560546875
+    },
+    {
+      "format": "PAM4",
+      "range_km": 400,
+      "architecture": "direct",
+      "gaussian_ber": 0.14138555526733398,
+      "bit_errors": 279122,
+      "ber": 0.13309574127197266,
+      "symbol_errors": 276958,
+      "ser": 0.2641277313232422
+    },
+    {
+      "format": "PAM4",
+      "range_km": 400,
+      "architecture": "passive",
+      "gaussian_ber": 0.42665719985961914,
+      "bit_errors": 925814,
+      "ber": 0.44146251678466797,
+      "symbol_errors": 699068,
+      "ser": 0.6666831970214844
+    },
+    {
+      "format": "PAM4",
+      "range_km": 400,
+      "architecture": "active",
+      "gaussian_ber": 0.011116504669189453,
+      "bit_errors": 18885,
+      "ber": 0.009005069732666016,
+      "symbol_errors": 18885,
+      "ser": 0.01801013946533203
+    },
+    {
+      "format": "PAM4",
+      "range_km": 500,
+      "architecture": "direct",
+      "gaussian_ber": 0.23046350479125977,
+      "bit_errors": 463306,
+      "ber": 0.22092151641845703,
+      "symbol_errors": 429960,
+      "ser": 0.41004180908203125
+    },
+    {
+      "format": "PAM4",
+      "range_km": 500,
+      "architecture": "passive",
+      "gaussian_ber": 0.45575666427612305,
+      "bit_errors": 973528,
+      "ber": 0.4642143249511719,
+      "symbol_errors": 731845,
+      "ser": 0.697941780090332
+    },
+    {
+      "format": "PAM4",
+      "range_km": 500,
+      "architecture": "active",
+      "gaussian_ber": 0.056792259216308594,
+      "bit_errors": 106087,
+      "ber": 0.05058622360229492,
+      "symbol_errors": 106083,
+      "ser": 0.10116863250732422
+    },
+    {
+      "format": "PAM8",
+      "range_km": 100,
+      "architecture": "direct",
+      "gaussian_ber": 0.0028470357259114585,
+      "bit_errors": 8017,
+      "ber": 0.0025485356648763022,
+      "symbol_errors": 8017,
+      "ser": 0.007645606994628906
+    },
+    {
+      "format": "PAM8",
+      "range_km": 100,
+      "architecture": "passive",
+      "gaussian_ber": 0.04863198598225912,
+      "bit_errors": 211194,
+      "ber": 0.06713676452636719,
+      "symbol_errors": 211078,
+      "ser": 0.20129966735839844
+    },
+    {
+      "format": "PAM8",
+      "range_km": 100,
+      "architecture": "active",
+      "gaussian_ber": 1.3987223307291666e-05,
+      "bit_errors": 33,
+      "ber": 1.049041748046875e-05,
+      "symbol_errors": 33,
+      "ser": 3.147125244140625e-05
+    },
+    {
+      "format": "PAM8",
+      "range_km": 200,
+      "architecture": "direct",
+      "gaussian_ber": 0.05544281005859375,
+      "bit_errors": 161551,
+      "ber": 0.05135567982991537,
+      "symbol_errors": 161540,
+      "ser": 0.15405654907226562
+    },
+    {
+      "format": "PAM8",
+      "range_km": 200,
+      "architecture": "passive",
+      "gaussian_ber": 0.2946837743123372,
+      "bit_errors": 1033428,
+      "ber": 0.3285179138183594,
+      "symbol_errors": 725704,
+      "ser": 0.6920852661132812
+    },
+    {
+      "format": "PAM8",
+      "range_km": 200,
+      "architecture": "active",
+      "gaussian_ber": 0.005974769592285156,
+      "bit_errors": 16936,
+      "ber": 0.005383809407552083,
+      "symbol_errors": 16936,
+      "ser": 0.01615142822265625
+    },
+    {
+      "format": "PAM8",
+      "range_km": 300,
+      "architecture": "direct",
+      "gaussian_ber": 0.15794658660888672,
+      "bit_errors": 474486,
+      "ber": 0.1508350372314453,
+      "symbol_errors": 448233,
+      "ser": 0.42746829986572266
+    },
+    {
+      "format": "PAM8",
+      "range_km": 300,
+      "architecture": "passive",
+      "gaussian_ber": 0.41626516977945965,
+      "bit_errors": 1363622,
+      "ber": 0.4334837595621745,
+      "symbol_errors": 836599,
+      "ser": 0.7978429794311523
+    },
+    {
+      "format": "PAM8",
+      "range_km": 300,
+      "architecture": "active",
+      "gaussian_ber": 0.039494832356770836,
+      "bit_errors": 114050,
+      "ber": 0.0362555185953776,
+      "symbol_errors": 114050,
+      "ser": 0.10876655578613281
+    },
+    {
+      "format": "PAM8",
+      "range_km": 400,
+      "architecture": "direct",
+      "gaussian_ber": 0.26292864481608075,
+      "bit_errors": 800678,
+      "ber": 0.2545286814371745,
+      "symbol_errors": 632902,
+      "ser": 0.6035823822021484
+    },
+    {
+      "format": "PAM8",
+      "range_km": 400,
+      "architecture": "passive",
+      "gaussian_ber": 0.4583670298258464,
+      "bit_errors": 1468417,
+      "ber": 0.4667971928914388,
+      "symbol_errors": 873857,
+      "ser": 0.8333749771118164
+    },
+    {
+      "format": "PAM8",
+      "range_km": 400,
+      "architecture": "active",
+      "gaussian_ber": 0.10251712799072266,
+      "bit_errors": 304921,
+      "ber": 0.09693177541097005,
+      "symbol_errors": 302941,
+      "ser": 0.2889070510864258
+    },
+    {
+      "format": "PAM8",
+      "range_km": 500,
+      "architecture": "direct",
+      "gaussian_ber": 0.33960437774658203,
+      "bit_errors": 1046063,
+      "ber": 0.3325344721476237,
+      "symbol_errors": 730348,
+      "ser": 0.6965141296386719
+    },
+    {
+      "format": "PAM8",
+      "range_km": 500,
+      "architecture": "passive",
+      "gaussian_ber": 0.47484779357910156,
+      "bit_errors": 1509246,
+      "ber": 0.47977638244628906,
+      "symbol_errors": 889883,
+      "ser": 0.848658561706543
+    },
+    {
+      "format": "PAM8",
+      "range_km": 500,
+      "architecture": "active",
+      "gaussian_ber": 0.17148907979329428,
+      "bit_errors": 516048,
+      "ber": 0.1640472412109375,
+      "symbol_errors": 478285,
+      "ser": 0.4561281204223633
+    }
+  ]
+}

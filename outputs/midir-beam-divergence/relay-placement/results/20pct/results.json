@@ -1,0 +1,647 @@
+{
+  "relay_fraction": 0.2,
+  "wavelength_um": 4,
+  "relay_diameter_m": 1,
+  "ground_tx_diameter_m": 0.65,
+  "destination_diameter_m": 0.3,
+  "assumptions": "Original compact-45cm mask profiles, 13.382 mm Gaussian input, 112.5 mm gap. Ideal pupil imaging to 65 cm ground and 1 m active Tx; external focus set for each hop. Passive relay 1 m and 98% throughput. Active fractions are for the second hop alone. Fractions relative to power after launch stop. Ideal pointing, no material absorption, atmosphere, jitter, coding or equalization. Receiver settings from simulate-relay-ook.py.",
+  "rate_Gbaud": 1,
+  "mean_launch_mW": 0.505,
+  "symbols_per_case": 1048576,
+  "plate_pair_transmission": 0.9984303430731624,
+  "max_grid_difference_dB": 1.0328262489586085e-08,
+  "optical_channels": [
+    {
+      "range_km": 100,
+      "relay_km": 20.0,
+      "first_hop": 0.9858752234621774,
+      "direct": 0.1266182396138571,
+      "passive": 0.028268483085131194,
+      "active": 0.39903641420415975,
+      "received_dBm": {
+        "direct": -11.942123506938527,
+        "passive": -18.45406117439655,
+        "active": -6.956960926950182
+      },
+      "change_from_fixed_20km_dB": {
+        "direct": 0.0,
+        "passive": 0.0,
+        "active": 0.0
+      }
+    },
+    {
+      "range_km": 200,
+      "relay_km": 40.0,
+      "first_hop": 0.9720913011713989,
+      "direct": 0.03312060728076215,
+      "passive": 0.02781128653885955,
+      "active": 0.11759826110730737,
+      "received_dBm": {
+        "direct": -17.766103307169843,
+        "passive": -18.524875422655146,
+        "active": -12.26307721885134
+      },
+      "change_from_fixed_20km_dB": {
+        "direct": 0.0,
+        "passive": 7.03550608840171,
+        "active": 0.9722803770926904
+      }
+    },
+    {
+      "range_km": 300,
+      "relay_km": 60.0,
+      "first_hop": 0.9578657362372199,
+      "direct": 0.014844735562840604,
+      "passive": 0.03733657199197847,
+      "active": 0.05391114186082562,
+      "received_dBm": {
+        "direct": -21.25136156198653,
+        "passive": -17.245741806118804,
+        "active": -15.650300914141583
+      },
+      "change_from_fixed_20km_dB": {
+        "direct": 0.0,
+        "passive": 12.162958139691213,
+        "active": 1.3102811730569477
+      }
+    },
+    {
+      "range_km": 400,
+      "relay_km": 80.0,
+      "first_hop": 0.9123698631622981,
+      "direct": 0.00837482928952023,
+      "passive": 0.026599846355602065,
+      "active": 0.03065687660797862,
+      "received_dBm": {
+        "direct": -23.737326586351394,
+        "passive": -18.718294937881254,
+        "active": -18.10180716014567
+      },
+      "change_from_fixed_20km_dB": {
+        "direct": 0.0,
+        "passive": 13.346419128127655,
+        "active": 1.4749750656413971
+      }
+    },
+    {
+      "range_km": 500,
+      "relay_km": 100.0,
+      "first_hop": 0.7944828488893942,
+      "direct": 0.005367215597055263,
+      "passive": 0.015995082811140673,
+      "active": 0.01971961651527193,
+      "received_dBm": {
+        "direct": -25.66959580957856,
+        "passive": -20.92722128988044,
+        "active": -20.018101568603587
+      },
+      "change_from_fixed_20km_dB": {
+        "direct": 0.0,
+        "passive": 13.168212514443855,
+        "active": 1.571718251865763
+      }
+    }
+  ],
+  "measurements": [
+    {
+      "format": "OOK",
+      "range_km": 100,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 100,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 100,
+      "architecture": "active",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "OOK",
+      "range_km": 200,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 200,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.0319671630859375,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 200,
+      "architecture": "active",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "OOK",
+      "range_km": 300,
+      "architecture": "direct",
+      "fixed_20km_ber": 9.5367431640625e-07,
+      "bit_errors": 1,
+      "ber": 9.5367431640625e-07,
+      "symbol_errors": 1,
+      "ser": 9.5367431640625e-07
+    },
+    {
+      "format": "OOK",
+      "range_km": 300,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.22157955169677734,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 300,
+      "architecture": "active",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "OOK",
+      "range_km": 400,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.0026502609252929688,
+      "bit_errors": 2779,
+      "ber": 0.0026502609252929688,
+      "symbol_errors": 2779,
+      "ser": 0.0026502609252929688
+    },
+    {
+      "format": "OOK",
+      "range_km": 400,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.3385438919067383,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 400,
+      "architecture": "active",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "OOK",
+      "range_km": 500,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.03561210632324219,
+      "bit_errors": 37342,
+      "ber": 0.03561210632324219,
+      "symbol_errors": 37342,
+      "ser": 0.03561210632324219
+    },
+    {
+      "format": "OOK",
+      "range_km": 500,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.39693737030029297,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "OOK",
+      "range_km": 500,
+      "architecture": "active",
+      "fixed_20km_ber": 4.76837158203125e-06,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM4",
+      "range_km": 100,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0
+    },
+    {
+      "format": "PAM4",
+      "range_km": 100,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.0019621849060058594,
+      "bit_errors": 4115,
+      "ber": 0.0019621849060058594,
+      "symbol_errors": 4115,
+      "ser": 0.003924369812011719
+    },
+    {
+      "format": "PAM4",
+      "range_km": 100,
+      "architecture": "active",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM4",
+      "range_km": 200,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.0005459785461425781,
+      "bit_errors": 1145,
+      "ber": 0.0005459785461425781,
+      "symbol_errors": 1145,
+      "ser": 0.0010919570922851562
+    },
+    {
+      "format": "PAM4",
+      "range_km": 200,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.21582794189453125,
+      "bit_errors": 4579,
+      "ber": 0.0021834373474121094,
+      "symbol_errors": 4579,
+      "ser": 0.004366874694824219
+    },
+    {
+      "format": "PAM4",
+      "range_km": 200,
+      "architecture": "active",
+      "fixed_20km_ber": 0.0,
+      "bit_errors": 0,
+      "ber": 0.0,
+      "symbol_errors": 0,
+      "ser": 0.0,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM4",
+      "range_km": 300,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.0404667854309082,
+      "bit_errors": 84865,
+      "ber": 0.0404667854309082,
+      "symbol_errors": 84865,
+      "ser": 0.0809335708618164
+    },
+    {
+      "format": "PAM4",
+      "range_km": 300,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.38393640518188477,
+      "bit_errors": 386,
+      "ber": 0.00018405914306640625,
+      "symbol_errors": 386,
+      "ser": 0.0003681182861328125
+    },
+    {
+      "format": "PAM4",
+      "range_km": 300,
+      "architecture": "active",
+      "fixed_20km_ber": 9.72747802734375e-05,
+      "bit_errors": 5,
+      "ber": 2.384185791015625e-06,
+      "symbol_errors": 5,
+      "ser": 4.76837158203125e-06,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM4",
+      "range_km": 400,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.13309574127197266,
+      "bit_errors": 279122,
+      "ber": 0.13309574127197266,
+      "symbol_errors": 276958,
+      "ser": 0.2641277313232422
+    },
+    {
+      "format": "PAM4",
+      "range_km": 400,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.44146251678466797,
+      "bit_errors": 6022,
+      "ber": 0.0028715133666992188,
+      "symbol_errors": 6022,
+      "ser": 0.0057430267333984375
+    },
+    {
+      "format": "PAM4",
+      "range_km": 400,
+      "architecture": "active",
+      "fixed_20km_ber": 0.009005069732666016,
+      "bit_errors": 2209,
+      "ber": 0.0010533332824707031,
+      "symbol_errors": 2209,
+      "ser": 0.0021066665649414062,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM4",
+      "range_km": 500,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.22092151641845703,
+      "bit_errors": 463306,
+      "ber": 0.22092151641845703,
+      "symbol_errors": 429960,
+      "ser": 0.41004180908203125
+    },
+    {
+      "format": "PAM4",
+      "range_km": 500,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.4642143249511719,
+      "bit_errors": 67386,
+      "ber": 0.03213214874267578,
+      "symbol_errors": 67386,
+      "ser": 0.06426429748535156
+    },
+    {
+      "format": "PAM4",
+      "range_km": 500,
+      "architecture": "active",
+      "fixed_20km_ber": 0.05058622360229492,
+      "bit_errors": 30105,
+      "ber": 0.014355182647705078,
+      "symbol_errors": 30105,
+      "ser": 0.028710365295410156,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM8",
+      "range_km": 100,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.0025485356648763022,
+      "bit_errors": 8017,
+      "ber": 0.0025485356648763022,
+      "symbol_errors": 8017,
+      "ser": 0.007645606994628906
+    },
+    {
+      "format": "PAM8",
+      "range_km": 100,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.06713676452636719,
+      "bit_errors": 211194,
+      "ber": 0.06713676452636719,
+      "symbol_errors": 211078,
+      "ser": 0.20129966735839844
+    },
+    {
+      "format": "PAM8",
+      "range_km": 100,
+      "architecture": "active",
+      "fixed_20km_ber": 1.049041748046875e-05,
+      "bit_errors": 33,
+      "ber": 1.049041748046875e-05,
+      "symbol_errors": 33,
+      "ser": 3.147125244140625e-05,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM8",
+      "range_km": 200,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.05135567982991537,
+      "bit_errors": 161551,
+      "ber": 0.05135567982991537,
+      "symbol_errors": 161540,
+      "ser": 0.15405654907226562
+    },
+    {
+      "format": "PAM8",
+      "range_km": 200,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.3285179138183594,
+      "bit_errors": 215667,
+      "ber": 0.0685586929321289,
+      "symbol_errors": 215526,
+      "ser": 0.20554161071777344
+    },
+    {
+      "format": "PAM8",
+      "range_km": 200,
+      "architecture": "active",
+      "fixed_20km_ber": 0.005383809407552083,
+      "bit_errors": 9655,
+      "ber": 0.0030692418416341147,
+      "symbol_errors": 9655,
+      "ser": 0.009207725524902344,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM8",
+      "range_km": 300,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.1508350372314453,
+      "bit_errors": 474486,
+      "ber": 0.1508350372314453,
+      "symbol_errors": 448233,
+      "ser": 0.42746829986572266
+    },
+    {
+      "format": "PAM8",
+      "range_km": 300,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.4334837595621745,
+      "bit_errors": 129559,
+      "ber": 0.04118569691975912,
+      "symbol_errors": 129558,
+      "ser": 0.12355613708496094
+    },
+    {
+      "format": "PAM8",
+      "range_km": 300,
+      "architecture": "active",
+      "fixed_20km_ber": 0.0362555185953776,
+      "bit_errors": 61126,
+      "ber": 0.019431432088216145,
+      "symbol_errors": 61126,
+      "ser": 0.05829429626464844,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM8",
+      "range_km": 400,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.2545286814371745,
+      "bit_errors": 800678,
+      "ber": 0.2545286814371745,
+      "symbol_errors": 632902,
+      "ser": 0.6035823822021484
+    },
+    {
+      "format": "PAM8",
+      "range_km": 400,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.4667971928914388,
+      "bit_errors": 230635,
+      "ber": 0.07331689198811848,
+      "symbol_errors": 230382,
+      "ser": 0.2197093963623047
+    },
+    {
+      "format": "PAM8",
+      "range_km": 400,
+      "architecture": "active",
+      "fixed_20km_ber": 0.09693177541097005,
+      "bit_errors": 184352,
+      "ber": 0.058603922526041664,
+      "symbol_errors": 184305,
+      "ser": 0.1757669448852539,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    },
+    {
+      "format": "PAM8",
+      "range_km": 500,
+      "architecture": "direct",
+      "fixed_20km_ber": 0.3325344721476237,
+      "bit_errors": 1046063,
+      "ber": 0.3325344721476237,
+      "symbol_errors": 730348,
+      "ser": 0.6965141296386719
+    },
+    {
+      "format": "PAM8",
+      "range_km": 500,
+      "architecture": "passive",
+      "fixed_20km_ber": 0.47977638244628906,
+      "bit_errors": 438504,
+      "ber": 0.13939666748046875,
+      "symbol_errors": 420711,
+      "ser": 0.40122127532958984
+    },
+    {
+      "format": "PAM8",
+      "range_km": 500,
+      "architecture": "active",
+      "fixed_20km_ber": 0.1640472412109375,
+      "bit_errors": 345567,
+      "ber": 0.10985279083251953,
+      "symbol_errors": 341100,
+      "ser": 0.3252983093261719,
+      "first_hop": {
+        "bit_errors": 0,
+        "ber": 0.0,
+        "symbol_errors": 0,
+        "ser": 0.0
+      }
+    }
+  ]
+}

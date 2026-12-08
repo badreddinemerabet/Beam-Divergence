@@ -4,6 +4,7 @@ This folder contains the Fresnel simulations, optical designs, data, and figures
 
 | Study | Start here |
 | --- | --- |
+| Relay placement at 4 µm, 100–500 km | [Fixed 20 km, 20% and 72% placements with OOK, PAM4 and PAM8](relay-placement/) |
 | Gaussian, Laguerre–Gaussian, Hermite–Gaussian, Airy, Bessel–Gaussian, and top-hat baselines | [Benchmark catalog](beam-benchmark-catalog.md) · [How we made and tuned each beam](how-we-made-and-tuned-each-beam.md) |
 | Finite apertures and diffraction | [Minimum 90%-power diameter](minimum-d90-beam-design.md) · [Joint arrival diameter and far-field angle](joint-diffraction-beam-derivation.md) |
 | 100 km relay simulation | [Design and 10 m bench procedure](passive-relay-100km-design.md) · [Optical layout](passive-relay-layout.svg) · [Lens mount](relay-mount-100km.svg) · [Ground-to-LEO layouts](ground-to-leo-relay-layout.svg) |

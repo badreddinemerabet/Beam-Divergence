@@ -1,0 +1,109 @@
+{
+  "channel_settings": {
+    "wavelength_um": 4,
+    "ground_tx_diameter_m": 0.65,
+    "relay_receive_diameter_m": 1,
+    "relay_transmit_diameter_m": 1,
+    "final_receive_diameter_m": 0.3,
+    "relay_altitude_km": 20,
+    "launch_amplitude_taper": 1.3146,
+    "focus": "Each transmitter wavefront converges toward its own receiver",
+    "power_reference": "After transmitting stop to receiving entrance aperture",
+    "sensitivity": "Illustrative thresholds referred to receiving entrance aperture"
+  },
+  "model": "Two single-pole filters, NRZ, hard-decision regeneration, perfect clock, equiprobable bits. DC midpoint threshold, sample at 13/16 UI. No FEC, atmosphere, pointing error or jitter.",
+  "rate_bps": 1000000000.0,
+  "on_dBm": 0.0,
+  "off_dBm": -20.0,
+  "mean_launch_dBm": -2.967086218813386,
+  "tx_bandwidth_Hz": 1000000000.0,
+  "rx_bandwidth_Hz": 750000000.0,
+  "responsivity_A_per_W": 1.0,
+  "optical_coupling": 0.5,
+  "background_W": 1e-08,
+  "dark_current_A": 1e-08,
+  "thermal_noise_A_per_sqrt_Hz": 2e-11,
+  "linear_limit_A": 0.001,
+  "samples_per_bit": 16,
+  "bits_per_case": 1048576,
+  "seed": 4261,
+  "relay_input_signal_on_uA": 495.0863369522015,
+  "relay_decision_errors": 0,
+  "measurements": [
+    {
+      "range_km": 100,
+      "direct": {
+        "end_errors": 0,
+        "end_ber": 0.0,
+        "hop_errors": 0,
+        "signal_on_uA": 60.70889441223844
+      },
+      "second_hop": {
+        "end_errors": 0,
+        "end_ber": 0.0,
+        "hop_errors": 0,
+        "signal_on_uA": 192.87085841934436
+      }
+    },
+    {
+      "range_km": 200,
+      "direct": {
+        "end_errors": 0,
+        "end_ber": 0.0,
+        "hop_errors": 0,
+        "signal_on_uA": 15.844089614161517
+      },
+      "second_hop": {
+        "end_errors": 0,
+        "end_ber": 0.0,
+        "hop_errors": 0,
+        "signal_on_uA": 45.03755661438188
+      }
+    },
+    {
+      "range_km": 300,
+      "direct": {
+        "end_errors": 2,
+        "end_ber": 1.9073486328125e-06,
+        "hop_errors": 2,
+        "signal_on_uA": 7.098362372635246
+      },
+      "second_hop": {
+        "end_errors": 0,
+        "end_ber": 0.0,
+        "hop_errors": 0,
+        "signal_on_uA": 19.076024150021812
+      }
+    },
+    {
+      "range_km": 400,
+      "direct": {
+        "end_errors": 3904,
+        "end_ber": 0.00372314453125,
+        "hop_errors": 3904,
+        "signal_on_uA": 4.004031408158598
+      },
+      "second_hop": {
+        "end_errors": 0,
+        "end_ber": 0.0,
+        "hop_errors": 0,
+        "signal_on_uA": 10.439646633875201
+      }
+    },
+    {
+      "range_km": 500,
+      "direct": {
+        "end_errors": 44246,
+        "end_ber": 0.04219627380371094,
+        "hop_errors": 44246,
+        "signal_on_uA": 2.565906560958417
+      },
+      "second_hop": {
+        "end_errors": 8,
+        "end_ber": 7.62939453125e-06,
+        "hop_errors": 8,
+        "signal_on_uA": 6.5660059649214695
+      }
+    }
+  ]
+}

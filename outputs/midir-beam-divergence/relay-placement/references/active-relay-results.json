@@ -1,0 +1,394 @@
+{
+  "settings": {
+    "wavelength_um": 4,
+    "ground_tx_diameter_m": 0.65,
+    "relay_receive_diameter_m": 1,
+    "relay_transmit_diameter_m": 1,
+    "final_receive_diameter_m": 0.3,
+    "relay_altitude_km": 20,
+    "launch_amplitude_taper": 1.3146,
+    "focus": "Each transmitter wavefront converges toward its own receiver",
+    "power_reference": "After transmitting stop to receiving entrance aperture",
+    "sensitivity": "Illustrative thresholds referred to receiving entrance aperture"
+  },
+  "assumptions": [
+    "Ground, relay and receiver lie on one vertical line.",
+    "Each hop uses a new coherent truncated Gaussian, normalized to its own launch power.",
+    "Ideal decode and re-encode is conditional on adequate received signal.",
+    "Atmospheric absorption, turbulence, pointing, optical aberration, receiver coupling and internal losses are omitted.",
+    "Detector saturation, electrical power, heat removal, data rate and bit errors are outside this optical model.",
+    "The active relay supplies additional optical power and uses a separate transmitting aperture.",
+    "D90 at the final plane encloses 90% of the relay's own launched power."
+  ],
+  "max_cartesian_difference_dB": 0.0007445966740914683,
+  "first_hop": {
+    "distance_km": 20.0,
+    "captured_pct": 99.0172673904403,
+    "loss_dB": 0.042890631956928035,
+    "launch_dBm": 30,
+    "received_dBm": 29.95710936804307,
+    "d90_m": 0.24314708175818528
+  },
+  "links": [
+    {
+      "total_km": 100,
+      "second_hop": {
+        "distance_km": 80.0,
+        "captured_pct": 38.57417168386887,
+        "loss_dB": 4.137033909158142,
+        "launch_dBm": 30,
+        "received_dBm": 25.86296609084186,
+        "d90_m": 0.6321824125712818
+      },
+      "direct": {
+        "distance_km": 100.0,
+        "captured_pct": 12.141778882447687,
+        "loss_dB": 9.157176804572417,
+        "launch_dBm": 30,
+        "received_dBm": 20.842823195427584,
+        "d90_m": 1.2157354087909265
+      },
+      "passive_received_dBm": 15.342184584391829,
+      "passive_loss_dB": 14.657815415608171,
+      "sensitivity": [
+        {
+          "assumed_sensitivity_dBm": -30,
+          "first_hop_margin_dB": 59.95710936804307,
+          "second_hop_margin_dB": 55.86296609084186,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -25.86296609084186
+        },
+        {
+          "assumed_sensitivity_dBm": -20,
+          "first_hop_margin_dB": 49.95710936804307,
+          "second_hop_margin_dB": 45.86296609084186,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -15.862966090841859
+        },
+        {
+          "assumed_sensitivity_dBm": -10,
+          "first_hop_margin_dB": 39.95710936804307,
+          "second_hop_margin_dB": 35.86296609084186,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -5.862966090841858
+        },
+        {
+          "assumed_sensitivity_dBm": 0,
+          "first_hop_margin_dB": 29.95710936804307,
+          "second_hop_margin_dB": 25.86296609084186,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 4.137033909158142
+        },
+        {
+          "assumed_sensitivity_dBm": 10,
+          "first_hop_margin_dB": 19.95710936804307,
+          "second_hop_margin_dB": 15.862966090841859,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 14.137033909158141
+        },
+        {
+          "assumed_sensitivity_dBm": 20,
+          "first_hop_margin_dB": 9.95710936804307,
+          "second_hop_margin_dB": 5.862966090841859,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 24.13703390915814
+        },
+        {
+          "assumed_sensitivity_dBm": 30,
+          "first_hop_margin_dB": -0.042890631956929326,
+          "second_hop_margin_dB": -4.137033909158141,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 34.13703390915814
+        }
+      ]
+    },
+    {
+      "total_km": 200,
+      "second_hop": {
+        "distance_km": 180.0,
+        "captured_pct": 9.007511322876375,
+        "loss_dB": 10.453951832759309,
+        "launch_dBm": 30,
+        "received_dBm": 19.54604816724069,
+        "d90_m": 1.422410428285384
+      },
+      "direct": {
+        "distance_km": 200.0,
+        "captured_pct": 3.1688179228323032,
+        "loss_dB": 14.991027142274833,
+        "launch_dBm": 30,
+        "received_dBm": 15.008972857725167,
+        "d90_m": 2.431470817581853
+      },
+      "passive_received_dBm": 8.279135295066101,
+      "passive_loss_dB": 21.7208647049339,
+      "sensitivity": [
+        {
+          "assumed_sensitivity_dBm": -30,
+          "first_hop_margin_dB": 59.95710936804307,
+          "second_hop_margin_dB": 49.54604816724069,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -19.54604816724069
+        },
+        {
+          "assumed_sensitivity_dBm": -20,
+          "first_hop_margin_dB": 49.95710936804307,
+          "second_hop_margin_dB": 39.54604816724069,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -9.546048167240691
+        },
+        {
+          "assumed_sensitivity_dBm": -10,
+          "first_hop_margin_dB": 39.95710936804307,
+          "second_hop_margin_dB": 29.54604816724069,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 0.4539518327593086
+        },
+        {
+          "assumed_sensitivity_dBm": 0,
+          "first_hop_margin_dB": 29.95710936804307,
+          "second_hop_margin_dB": 19.54604816724069,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 10.453951832759309
+        },
+        {
+          "assumed_sensitivity_dBm": 10,
+          "first_hop_margin_dB": 19.95710936804307,
+          "second_hop_margin_dB": 9.546048167240691,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 20.45395183275931
+        },
+        {
+          "assumed_sensitivity_dBm": 20,
+          "first_hop_margin_dB": 9.95710936804307,
+          "second_hop_margin_dB": -0.4539518327593086,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 30.45395183275931
+        },
+        {
+          "assumed_sensitivity_dBm": 30,
+          "first_hop_margin_dB": -0.042890631956929326,
+          "second_hop_margin_dB": -10.453951832759309,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 40.45395183275931
+        }
+      ]
+    },
+    {
+      "total_km": 300,
+      "second_hop": {
+        "distance_km": 280.0,
+        "captured_pct": 3.815204830004362,
+        "loss_dB": 14.184821407621442,
+        "launch_dBm": 30,
+        "received_dBm": 15.815178592378558,
+        "d90_m": 2.212638443999486
+      },
+      "direct": {
+        "distance_km": 300.0,
+        "captured_pct": 1.4196724745270493,
+        "loss_dB": 18.478118379495836,
+        "launch_dBm": 30,
+        "received_dBm": 11.521881620504164,
+        "d90_m": 3.647206226372779
+      },
+      "passive_received_dBm": 4.43752881427401,
+      "passive_loss_dB": 25.56247118572599,
+      "sensitivity": [
+        {
+          "assumed_sensitivity_dBm": -30,
+          "first_hop_margin_dB": 59.95710936804307,
+          "second_hop_margin_dB": 45.81517859237856,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -15.815178592378558
+        },
+        {
+          "assumed_sensitivity_dBm": -20,
+          "first_hop_margin_dB": 49.95710936804307,
+          "second_hop_margin_dB": 35.81517859237856,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -5.815178592378558
+        },
+        {
+          "assumed_sensitivity_dBm": -10,
+          "first_hop_margin_dB": 39.95710936804307,
+          "second_hop_margin_dB": 25.815178592378558,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 4.184821407621442
+        },
+        {
+          "assumed_sensitivity_dBm": 0,
+          "first_hop_margin_dB": 29.95710936804307,
+          "second_hop_margin_dB": 15.815178592378558,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 14.184821407621442
+        },
+        {
+          "assumed_sensitivity_dBm": 10,
+          "first_hop_margin_dB": 19.95710936804307,
+          "second_hop_margin_dB": 5.815178592378558,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 24.184821407621442
+        },
+        {
+          "assumed_sensitivity_dBm": 20,
+          "first_hop_margin_dB": 9.95710936804307,
+          "second_hop_margin_dB": -4.184821407621442,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 34.18482140762144
+        },
+        {
+          "assumed_sensitivity_dBm": 30,
+          "first_hop_margin_dB": -0.042890631956929326,
+          "second_hop_margin_dB": -14.184821407621442,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 44.18482140762144
+        }
+      ]
+    },
+    {
+      "total_km": 400,
+      "second_hop": {
+        "distance_km": 380.0,
+        "captured_pct": 2.08792932677504,
+        "loss_dB": 16.802842056271835,
+        "launch_dBm": 30,
+        "received_dBm": 13.197157943728165,
+        "d90_m": 3.0028664597135886
+      },
+      "direct": {
+        "distance_km": 400.0,
+        "captured_pct": 0.8008062816317196,
+        "loss_dB": 20.96472528851298,
+        "launch_dBm": 30,
+        "received_dBm": 9.03527471148702,
+        "d90_m": 4.862941635163706
+      },
+      "passive_received_dBm": 1.7837016356333955,
+      "passive_loss_dB": 28.216298364366605,
+      "sensitivity": [
+        {
+          "assumed_sensitivity_dBm": -30,
+          "first_hop_margin_dB": 59.95710936804307,
+          "second_hop_margin_dB": 43.197157943728165,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -13.197157943728165
+        },
+        {
+          "assumed_sensitivity_dBm": -20,
+          "first_hop_margin_dB": 49.95710936804307,
+          "second_hop_margin_dB": 33.197157943728165,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -3.1971579437281648
+        },
+        {
+          "assumed_sensitivity_dBm": -10,
+          "first_hop_margin_dB": 39.95710936804307,
+          "second_hop_margin_dB": 23.197157943728165,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 6.802842056271835
+        },
+        {
+          "assumed_sensitivity_dBm": 0,
+          "first_hop_margin_dB": 29.95710936804307,
+          "second_hop_margin_dB": 13.197157943728165,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 16.802842056271835
+        },
+        {
+          "assumed_sensitivity_dBm": 10,
+          "first_hop_margin_dB": 19.95710936804307,
+          "second_hop_margin_dB": 3.1971579437281648,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 26.802842056271835
+        },
+        {
+          "assumed_sensitivity_dBm": 20,
+          "first_hop_margin_dB": 9.95710936804307,
+          "second_hop_margin_dB": -6.802842056271835,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 36.802842056271835
+        },
+        {
+          "assumed_sensitivity_dBm": 30,
+          "first_hop_margin_dB": -0.042890631956929326,
+          "second_hop_margin_dB": -16.802842056271835,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 46.802842056271835
+        }
+      ]
+    },
+    {
+      "total_km": 500,
+      "second_hop": {
+        "distance_km": 480.0,
+        "captured_pct": 1.313201192984294,
+        "loss_dB": 18.816687314054903,
+        "launch_dBm": 30,
+        "received_dBm": 11.183312685945097,
+        "d90_m": 3.7930944754276905
+      },
+      "direct": {
+        "distance_km": 500.0,
+        "captured_pct": 0.5131813121916833,
+        "loss_dB": 22.89729167105768,
+        "launch_dBm": 30,
+        "received_dBm": 7.10270832894232,
+        "d90_m": 6.078677043954632
+      },
+      "passive_received_dBm": -0.24604431654619674,
+      "passive_loss_dB": 30.246044316546197,
+      "sensitivity": [
+        {
+          "assumed_sensitivity_dBm": -30,
+          "first_hop_margin_dB": 59.95710936804307,
+          "second_hop_margin_dB": 41.1833126859451,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -11.183312685945097
+        },
+        {
+          "assumed_sensitivity_dBm": -20,
+          "first_hop_margin_dB": 49.95710936804307,
+          "second_hop_margin_dB": 31.183312685945097,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": -1.183312685945097
+        },
+        {
+          "assumed_sensitivity_dBm": -10,
+          "first_hop_margin_dB": 39.95710936804307,
+          "second_hop_margin_dB": 21.183312685945097,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 8.816687314054903
+        },
+        {
+          "assumed_sensitivity_dBm": 0,
+          "first_hop_margin_dB": 29.95710936804307,
+          "second_hop_margin_dB": 11.183312685945097,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 18.816687314054903
+        },
+        {
+          "assumed_sensitivity_dBm": 10,
+          "first_hop_margin_dB": 19.95710936804307,
+          "second_hop_margin_dB": 1.183312685945097,
+          "both_above_threshold": true,
+          "required_relay_launch_dBm": 28.816687314054903
+        },
+        {
+          "assumed_sensitivity_dBm": 20,
+          "first_hop_margin_dB": 9.95710936804307,
+          "second_hop_margin_dB": -8.816687314054903,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 38.8166873140549
+        },
+        {
+          "assumed_sensitivity_dBm": 30,
+          "first_hop_margin_dB": -0.042890631956929326,
+          "second_hop_margin_dB": -18.816687314054903,
+          "both_above_threshold": false,
+          "required_relay_launch_dBm": 48.8166873140549
+        }
+      ]
+    }
+  ]
+}

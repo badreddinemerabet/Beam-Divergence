@@ -4,6 +4,8 @@
 
 For the newer 4 µm studies, see the [mid-infrared research and benchmark index](outputs/midir-beam-divergence/README.md).
 
+For the 100–500 km communication simulations, see the [compact-mask relay placement study, measurements and eye diagrams](outputs/midir-beam-divergence/relay-placement/).
+
 This project compares free-space Gaussian beams over a propagation range of 0–100 km. It contains equivalent Python and MATLAB implementations.
 
 ## Baseline assumptions
